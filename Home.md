@@ -1,2 +1,2 @@
 Welcome to the MMM-Rest wiki!
-![screenshot](screenshot.png)
+![screenshot](https://github.com/Tuxdiver/MMM-Rest/wiki/Home/screenshot.png)
